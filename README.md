@@ -41,10 +41,3 @@ https://github.com/user-attachments/assets/527b8997-69ee-4e62-8166-4ab035253243
     <td width="50%" valign="top"><a href="https://github.com/DT-DT001/ESP_TT"><img src="assets/esp-tt.png" alt="ESP_TT" width="100%"></a><br>ESP32-S3 USB 转 UART 透传，支持运行时切换波特率。</td>
   </tr>
 </table>
-
-## 贡献 · Contributions
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/DT-DT001/DT-DT001/output/contribution-snake-dark.svg">
-  <img src="https://raw.githubusercontent.com/DT-DT001/DT-DT001/output/contribution-snake.svg" alt="Animated snake crossing the DarkThunder GitHub contribution grid" width="100%">
-</picture>
