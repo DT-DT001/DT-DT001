@@ -37,7 +37,7 @@ https://github.com/user-attachments/assets/527b8997-69ee-4e62-8166-4ab035253243
 
 <table>
   <tr>
-    <td width="50%" valign="top"><a href="https://github.com/DT-DT001/FourColor_E-ink_Driver"><img src="assets/fourcolor-eink.png" alt="FourColor E-ink Driver" width="100%"></a><br>可移植的四色电子纸 C 驱动，包含离线抖动工具。</td>
-    <td width="50%" valign="top"><a href="https://github.com/DT-DT001/ESP_TT"><img src="assets/esp-tt.png" alt="ESP_TT" width="100%"></a><br>ESP32-S3 USB 转 UART 透传，支持运行时切换波特率。</td>
+    <td width="50%" valign="top"><a href="https://github.com/DT-DT001/TA31_Module"><img src="assets/ta31-audio.png" alt="TA31 双麦音频模块" width="100%"></a><br>双麦音频板，支持立体声播放与全双工回声消除。</td>
+    <td width="50%" valign="top"><a href="https://github.com/DT-DT001/Stepper-Motor_Driver"><img src="assets/stepper-motor.png" alt="TMC2209 步进电机驱动板与 MT6835 磁编码器" width="100%"></a><br>步进电机驱动板，搭载磁编码器，实时测量轴角度。</td>
   </tr>
 </table>
